@@ -114,7 +114,28 @@ a, .enlace {
     font-size: 14px;
     margin-top: 16px;
 }
-footer {
-    border-top: 1px solid #C8C2B7;
-    color: #56483B;
+footer{
+    padding-top: 3%;
+    padding-bottom: 1%;
+    background-color: #191A1E;
+}
+
+.ft{
+    text-align: center;
+    color:#ffffff;
+}
+
+a.ft:hover{
+    color:#49110B;
+}
+
+#hd-ft{
+    font-size: clamp(0.8rem, 1.8vw, 1.8rem);
+}
+
+#nv-ft{
+    font-size: clamp(0.8rem, 1vw, 1rem);
+}
+#cp-ft{
+    font-size: clamp(0.8rem, 1.3vw, 2.5rem);
 }
