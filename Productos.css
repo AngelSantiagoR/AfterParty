@@ -7,6 +7,44 @@ html {
 /**la etiqueta <body> tiene su propio fondo opaco (--bs-bg-body) que tapa por completo 
 al <html> que está detrás, lo ideal sería declararle un fondo a body. No lo haremos 
 para no llegar afectar los bodies de otras partes del ptoyecto. **/
+ul.nav{
+    display: flex;
+    justify-content: center;
+    background-color: #191A1E;
+}
+.active{
+    background-color: #ffffff;
+    color: #000000;
+}
+li.nav-item{
+    padding-right: 3%;
+    padding-left: 3%;  
+}
+a.nav-link{
+     color:#ffffff;
+}
+a.active{
+    color: #000000;
+}
+a:hover{
+     color:#000000;
+}
+
+#grid-nav{
+  background-color: #191A1E;
+  align-items: center;
+}
+
+#logo{
+    height: 100px;
+    width: 120px;
+}
+.mini-icon{
+    height: 20px;
+    width: 20px;
+}
+
+
 .pagProd {
   min-height: 100vh;
   width: 100%;
@@ -152,4 +190,32 @@ Conclusion, favor de no quitar por fines esteticos <3, gracias**/
   background-color: #320B0A !important;
   color: #FFFFFF !important;
 }
+
+
+footer{
+    padding-top: 3%;
+    padding-bottom: 1%;
+    background-color: #191A1E;
+}
+
+.ft{
+    text-align: center;
+    color:#ffffff;
+}
+
+a.ft:hover{
+    color:#49110B;
+}
+
+#hd-ft{
+    font-size: clamp(0.8rem, 1.8vw, 1.8rem);
+}
+
+#nv-ft{
+    font-size: clamp(0.8rem, 1vw, 1rem);
+}
+#cp-ft{
+    font-size: clamp(0.8rem, 1.3vw, 2.5rem);
+}
+
 
