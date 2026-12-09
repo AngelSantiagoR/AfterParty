@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width">
+  <title>replit</title>
+  <!--Librerias Bootstrap y FontAwesome-->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.1/css/all.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
+  <!--Importamos Productos.css-->
+  <link rel="stylesheet" href="Productos.css">
+</head>
+
+<body>    
+<!-- ========================================== -->
+<!------AQUI VA LA BARRA DE NAVEGACIÓN------>   
+<!-- ========================================== -->
+
+
+
+<div class="pagProd"> <!--Este div sirve para ponerle fondo a la pag sin tocar el "<body>" just in case-->
+<div class="container"><!--Todo va aqui adentro (SideBar y Resultado de Busqueda)-->
+
+    <!---Boton para guardar/despliegar Sidebar, ahi lo checamos, no entra en MVP--->
+    <!--<button class="btn btn-outline mb-1" type="button" data-bs-toggle="collapse" data-bs-target="#menuLateral">☰ Filtros
+    </button>-->
+
+  <div class="row">
+    <!-- ========================================== -->
+    <!------------------- SIDEBAR -------------------->
+    <!-- ========================================== -->
+    <div class="col-12 md:col-3 collapse collapse-horizontal show border-end" id="menuLateral">
+      <div style="width: 250px;" class="pe-3">    
+
+
+    <!-- CONTENEDOR ÚNICO (No lo repitas para cada filtro) -->
+    <div class="accordion accordion-flush" id="accordionFiltros">
+
+    <!------------------------------------------------->
+    <!------------- FILTROS DE BUSQUEDA --------------->
+    <!------------------------------------------------->
+
+   <!-------------CATEGORIA----------->  
+    <details class="accordion-item bg-transparent" open>
+    <summary class="accordion-header bg-transparent fw-bold px-2 d-flex justify-content-between align-items-center">
+      <span>Categoria</span>
+      <i class="fa-solid fa-chevron-down fs-xs"></i>
+    </summary>
+
+    <div class="accordion-body px-2 pt-2">
+       <!--Vestidos--> 
+       <div class="form-check mb-1"> <!---mb-n representa el espacio debajo de-->
+         <input type="checkbox" class="form-check-input" id="vestidos"> <!--id y for tienen que tener el mismo valor-->   
+         <label class="form-check-label" for="vestidos">Vestidos</label> <!--id y for tienen que tener el mismo valor-->
+        </div>
+       <!--Trajes--> 
+       <div class="form-check mb-1"> 
+         <input type="checkbox" class="form-check-input" id="trajes">    
+         <label class="form-check-label" for="trajes">Trajes</label>
+        </div>
+        <!--Decoración--> 
+       <div class="form-check mb-1"> 
+         <input type="checkbox" class="form-check-input" id="decoracion">    
+         <label class="form-check-label" for="decoracion">Decoración</label>
+        </div>
+       <!--Accesorios--> 
+       <div class="form-check mb-1"> 
+         <input type="checkbox" class="form-check-input" id="accesorios">    
+         <label class="form-check-label" for="accesorios">Accesorios</label> 
+        </div>
+       <!--Ramos y Flores--> 
+       <div class="form-check mb-1"> 
+         <input type="checkbox" class="form-check-input" id="ramyFlor">    
+         <label class="form-check-label" for="ramyFlor">Ramos y Flores</label>
+        </div>
+       <!--Centros de mesa--> 
+       <div class="form-check mb-1"> 
+         <input type="checkbox" class="form-check-input" id="centros">    
+         <label class="form-check-label" for="centros">Centros de mesas</label> 
+        </div> 
+        <!--Infantil--> 
+       <div class="form-check mb-1"> 
+         <input type="checkbox" class="form-check-input" id="infantil">    
+         <label class="form-check-label" for="infantil">Infantil</label>
+        </div>
+       <!--Calzado--> 
+       <div class="form-check mb-1"> 
+         <input type="checkbox" class="form-check-input" id="calzado">    
+         <label class="form-check-label" for="calzado">Calzado</label> 
+        </div>
+        <!--Calzado Infantil--> 
+       <div class="form-check mb-1"> 
+         <input type="checkbox" class="form-check-input" id="infcalzado">    
+         <label class="form-check-label" for="infcalzado">Calzado Infantil</label> 
+        </div>
+
+    </div>
+   </details>
+
+   
+  <!-------------TALLA----------->
+  <details class="accordion-item bg-transparent">
+    <summary class="accordion-header bg-transparent fw-bold px-2 d-flex justify-content-between align-items-center">
+      <span>Talla</span>
+      <i class="fa-solid fa-chevron-down fs-xs"></i>
+    </summary>
+
+    <div class="accordion-body px-2 pt-2">
+       <!--Talla XS--> 
+       <div class="form-check mb-1"> 
+         <input type="checkbox" class="form-check-input" id="tallaXS">    
+         <label class="form-check-label" for="tallaXS">XS</label> 
+        </div> 
+       <!--Talla S--> 
+       <div class="form-check mb-1"> 
+         <input type="checkbox" class="form-check-input" id="tallaS">    
+         <label class="form-check-label" for="tallaS">S</label>
+        </div>
+        <!--Talla M--> 
+       <div class="form-check mb-1"> 
+         <input type="checkbox" class="form-check-input" id="tallaM">    
+         <label class="form-check-label" for="tallaM">M</label>
+        </div>
+       <!--Talla L--> 
+       <div class="form-check mb-1"> 
+         <input type="checkbox" class="form-check-input" id="tallaL">    
+         <label class="form-check-label" for="tallaL">L</label> 
+        </div>
+        <!--Talla XL--> 
+       <div class="form-check mb-1"> 
+         <input type="checkbox" class="form-check-input" id="tallaXL">    
+         <label class="form-check-label" for="tallaXL">XL</label> 
+        </div>
+
+    </div>
+  </details>
+
+  <!-------------PRECIO----------->
+    <details class="accordion-item bg-transparent">
+     <summary class="accordion-header bg-transparent fw-bold px-2 d-flex justify-content-between align-items-center">
+      <span>Precio</span>
+      <i class="fa-solid fa-chevron-down fs-xs"></i>
+     </summary>
+
+     <div class="accordion-body px-2 pt-2">
+       <!--Hasta $500--> 
+       <div class="form-check mb-1"> 
+         <input type="checkbox" class="form-check-input" id="intervPrecio1">    
+         <label class="form-check-label" for="intervPrecio1">Hasta $500</label> 
+        </div> 
+       <!--$500-$1,000--> 
+       <div class="form-check mb-1"> 
+         <input type="checkbox" class="form-check-input" id="intervPrecio2">    
+         <label class="form-check-label" for="intervPrecio2">$500 a $1,000</label>
+        </div>
+        <!--Más de $1,000--> 
+       <div class="form-check mb-1"> 
+         <input type="checkbox" class="form-check-input" id="intervPrecio3">    
+         <label class="form-check-label" for="intervPrecio3">Más de $1,000</label>
+        </div>
+     </div>
+    </details>
+
+  <!-------------ESTADO----------->
+    <details class="accordion-item bg-transparent">
+     <summary class="accordion-header bg-transparent fw-bold px-2 d-flex justify-content-between align-items-center">
+      <span>Estado</span>
+      <i class="fa-solid fa-chevron-down fs-xs"></i>
+     </summary>
+
+     <div class="accordion-body px-2 pt-2">
+       <!--Como Nuevo--> 
+       <div class="form-check mb-1"> 
+         <input type="checkbox" class="form-check-input" id="estado1">    
+         <label class="form-check-label" for="estado1">Como nuevo</label> 
+        </div> 
+       <!--Buen estado--> 
+       <div class="form-check mb-1"> 
+         <input type="checkbox" class="form-check-input" id="estado2">    
+         <label class="form-check-label" for="estado2">Buen estado</label>
+        </div>
+        <!--Con desgaste visible--> 
+       <div class="form-check mb-1"> 
+         <input type="checkbox" class="form-check-input" id="estado3">    
+         <label class="form-check-label" for="estado3">Con desgaste visible</label>
+        </div>
+     </div>
+    </details>
+
+
+</div> <!-- Aquí cierra el único contenedor accordion -->
+
+
+      </div>
+    </div><!----cerramos SideBar-------->
+    
+    <!-------------Resultados de busqueda--->
+    <div class="col">
+      Productos
+    </div>
+
+
+  </div><!----Cerramos fila(row)---->
+
+</div> <!--Cerramos container-->
+
+
+</div>
+<!--URL del--> 
+<script src="https://jsdelivr.net" crossorigin="anonymous"></script>
+</body>
+</html>

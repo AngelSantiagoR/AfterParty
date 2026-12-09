@@ -1,0 +1,31 @@
+html {
+    height: 100%;
+    width: 100%;
+    background-color: #D9D9D9;
+  }
+
+.pagProd {
+  min-height: 100vh; /* Asegura que el fondo cubra toda la pantalla */
+  width: 100%;
+  /*background-color: #D9D9D9;
+  --bs-bg-body: #D9D9D9; /* Sobrescribe el fondo de Bootstrap solo en tu página */
+  color: rgb(255, 255, 255);
+
+/* Variables específicas de los acordeones (SideBar) */
+  --bs-accordion-color: #ca1515;        /* Texto interno del acordeón */
+  --bs-accordion-btn-color: #aa37b9;    /* Título del acordeón cerrado */
+  --bs-accordion-active-color: #212529; /* Título del acordeón abierto */
+}
+
+
+
+/*.contenedor-productos {
+  display: grid;
+  grid-template-columns: 260px 1fr; /* 260px fijos para filtros, el resto para productos */
+ /* gap: 24px;
+}*/
+
+
+
+
+
