@@ -1,0 +1,231 @@
+.h2_somos{
+    color:black;
+    text-align:justify;
+    margin:25px 20%;
+}
+.p_tamanio{
+    text-align: center;
+}
+
+.img_tam{
+ width: 100%;
+ height: 100%;
+}
+.img_tam2{
+    width: 75%;
+    height: 50%;
+}
+.contanedor{
+      display: flex;
+  justify-content: center; /* horizontal */
+  align-items: center;     /* vertical */
+  height: 10vh;           
+}
+
+.h2_equipo{
+background: #E0DDD4;
+
+    color:black;
+    text-align: center;
+}
+
+.body_about{
+    background-color: white;
+    color:black;
+    font-family:Arial;
+}
+
+.mision{
+    width:auto;
+    height:auto;
+    margin: 50px;
+    padding:50px;
+}
+.vision{
+    width:auto;
+    height:auto;
+    margin: 50px;
+    padding:50px;
+}
+.center{
+    display: flex;
+  justify-content: center; /* horizontal */
+  align-items: center;     /* vertical */
+  min-height: 50vh;
+}
+
+.cuerpo{
+    color:black;
+}
+
+.center2{
+    display: flex;
+  justify-content: center; /* horizontal */
+  align-items: center;     /* vertical */
+  height: 10vh;
+  width: 100vw;
+}
+
+.banner{
+     width: 100%;
+    height: 100px;
+    background: url("/about_us/Pictures/banner.jpg");
+}
+
+.col_fondo{
+    background: #E0DDD4;
+    margin:10px;
+
+}
+
+
+
+/*Nav*/
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 32px;
+  color: #fff;
+  border-bottom: 2px solid #e5e5e5;
+
+  /* Fondo oscuro con patrón de cuadros sutil */
+  background-color: #1a1a1a;
+  background-image:
+    conic-gradient(#222 25%, transparent 0 50%, #222 0 75%, transparent 0);
+  background-size: 6px 6px;
+}
+
+/* Logo */
+.navbar__logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #fff;
+  text-decoration: none;
+}
+
+.navbar__logo-text {
+  font-size: 1.7rem;
+  letter-spacing: 0.5px;
+}
+
+.navbar__logo-icon {
+  font-size: 2rem;
+  line-height: 1;
+}
+
+/* Links centrales */
+.navbar__links {
+  display: flex;
+  gap: 48px;
+  list-style: none;
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.navbar__links a {
+  color: #fff;
+  text-decoration: none;
+  font-size: 1.05rem;
+  transition: color 0.2s;
+}
+
+.navbar__links a:hover {
+  color: #ff6b8a;
+}
+
+/* Iconos derecha */
+.navbar__actions {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.navbar__actions a {
+  color: #fff;
+  display: flex;
+  transition: color 0.2s;
+}
+
+.navbar__actions a:hover {
+  color: #ff6b8a;
+}
+
+.navbar__actions svg {
+  width: 22px;
+  height: 22px;
+}
+
+/* Responsive */
+@media (max-width: 700px) {
+  .navbar {
+    padding: 12px 16px;
+  }
+
+  .navbar__links {
+    position: static;
+    transform: none;
+    gap: 16px;
+  }
+
+  .navbar__logo-text {
+    font-size: 1.3rem;
+  }
+}
+
+
+
+/*footer*/
+/* Footer */
+.footer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  padding: 12px 16px 14px;
+  color: #fff;
+  text-align: center;
+
+  background-color: #1a1a1a;
+  background-image:
+    conic-gradient(#222 25%, transparent 0 50%, #222 0 75%, transparent 0);
+  background-size: 6px 6px;
+}
+
+.footer__brand {
+  font-family: "Inter", Arial, sans-serif;
+  font-size: 1.5rem;
+  font-weight: 400;
+  letter-spacing: 0.5px;
+}
+
+.footer__links {
+  display: flex;
+  list-style: none;
+  font-family: "Inter", Arial, sans-serif;
+  font-size: 0.7rem;
+}
+
+.footer__links li + li::before {
+  content: "|";
+  margin: 0 4px;
+  color: #fff;
+}
+
+.footer__links a {
+  color: #fff;
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.footer__links a:hover {
+  color: #ff6b8a;
+}
+
+.footer__copy {
+  font-family: "Inter", Arial, sans-serif;
+  font-size: 1rem;
+  margin-top: 4px;
+}

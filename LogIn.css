@@ -1,0 +1,141 @@
+/* Paleta: vino #49110B, café #56483B, gris #C8C2B7,
+   carbón #191A1E, arena #AD9E89 y crema #E7E5DB. */
+body {
+    background-color: #E7E5DB;
+    color: #191A1E;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    /* Ancho mínimo para conservar la distribución de escritorio. */
+    min-width: 1200px;
+}
+
+/* Encabezado */
+.encabezado {
+    background-color: #191A1E;
+    padding: 18px 0;
+}
+.encabezado a {
+    color: #E7E5DB;
+    text-decoration: none;
+}
+.marca {
+    font-size: 32px;
+    font-weight: bold;
+}
+.marca span {
+    color: #AD9E89;
+}
+.encabezado a:hover {
+    text-decoration: underline;
+}
+
+/* Fotografía con texto en la parte inferior */
+.foto-evento {
+    background-image: linear-gradient(transparent 45%, #49110B), url('assets/celebracion.png');
+    background-size: cover;
+    background-position: center;
+    min-height: 700px;
+    display: flex;
+    align-items: flex-end;
+    padding: 45px;
+}
+.texto-foto {
+    color: #E7E5DB;
+    max-width: 480px;
+}
+.texto-foto h2 {
+    font-family: Georgia, serif;
+    font-style: italic;
+    font-size: 42px;
+}
+
+/* Formulario */
+.formulario-seccion {
+    padding: 45px 30px;
+}
+.formulario-contenido {
+    width: 100%;
+    max-width: 490px;
+}
+.estrella {
+    color: #56483B;
+    font-size: 60px;
+}
+h1 {
+    font-family: Georgia, serif;
+    font-size: 40px;
+    font-weight: bold;
+}
+.formulario-contenido p {
+    color: #56483B;
+}
+.form-label {
+    font-weight: bold;
+}
+.form-control {
+    background-color: #E7E5DB;
+    border: 1px solid #AD9E89;
+    border-radius: 10px;
+    padding: 14px;
+}
+.form-control:focus {
+    background-color: #E7E5DB;
+    border-color: #49110B;
+    box-shadow: 0 0 0 3px #C8C2B7;
+}
+.form-control::placeholder {
+    color: #56483B;
+}
+.form-check-input:checked {
+    background-color: #49110B;
+    border-color: #49110B;
+}
+.boton-vino {
+    background-color: #49110B;
+    color: #E7E5DB;
+    border-radius: 10px;
+    padding: 14px;
+    font-size: 20px;
+}
+.boton-vino:hover, .boton-vino:focus {
+    background-color: #56483B;
+    color: #E7E5DB;
+}
+a, .enlace {
+    color: #49110B;
+}
+.enlace {
+    border: none;
+    background: none;
+    text-decoration: underline;
+    padding: 0;
+}
+.aviso {
+    font-size: 14px;
+    margin-top: 16px;
+}
+footer{
+    padding-top: 3%;
+    padding-bottom: 1%;
+    background-color: #191A1E;
+}
+
+.ft{
+    text-align: center;
+    color:#ffffff;
+}
+
+a.ft:hover{
+    color:#49110B;
+}
+
+#hd-ft{
+    font-size: clamp(0.8rem, 1.8vw, 1.8rem);
+}
+
+#nv-ft{
+    font-size: clamp(0.8rem, 1vw, 1rem);
+}
+#cp-ft{
+    font-size: clamp(0.8rem, 1.3vw, 2.5rem);
+}
