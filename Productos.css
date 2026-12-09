@@ -1,0 +1,155 @@
+html {
+    height: 100%;
+    width: 100%;
+    background-color: #ffffff; /*Este no hace nada pq no es capaz de imponerse sobre Bootstrap*/
+  }
+
+/**la etiqueta <body> tiene su propio fondo opaco (--bs-bg-body) que tapa por completo 
+al <html> que está detrás, lo ideal sería declararle un fondo a body. No lo haremos 
+para no llegar afectar los bodies de otras partes del ptoyecto. **/
+.pagProd {
+  min-height: 100vh;
+  width: 100%;
+  background-color: #FFFFFF;
+  color: #1E1E1E;
+
+  --bs-bg-body: #FFFFFF;
+  --bs-fg-body: #1E1E1E;
+  --bs-border-color: #E5E5E5;
+}
+
+
+/*-------------------------------------SideBar-----------------------*/
+
+/** Le damos un ancho minimo al SideBar, pq si no se acorta al largo de la palabra mas larga y 
+si no hace esto, no se queda con su tercio de ancho y acapara mas al hacer la pestaña mas pequeña.
+Conclusion, favor de no quitar por fines esteticos <3, gracias**/  
+@media (min-width: 768px) {
+  #menuLateral > div {
+    min-width: 220px;
+  }
+}
+
+/* Usamos h3 para la palabra "filtors" */
+.pagProd h3 {
+  color: #191A1E !important;
+  --bs-heading-color: #9e2f2f;
+  margin-top: 30px;
+  /*margin-bottom: -20px;  /*Creo que no lo voy a poder utilizar pq luego puse el boton de limpiar filtros y los meti en un conteneedor*/
+}
+
+/*Hacemos el boton de limpiar filtros aún mas chiquito de lo que Bootstrap trae por defecto en xs*/
+.pagProd .btn-vino.btn-xs {
+  min-height: auto !important; /* Quita el alto mínimo obligatorio de Bootstrap */
+  font-size: 0.7rem !important; /* Letra muy pequeña */
+  padding: 0.2rem 0.5rem !important; /* Relleno mínimo arriba/abajo y a los lados */
+  line-height: 1.2 !important;
+}
+
+/*Filtros: Categoria/Precio/Talla/Estado*/
+.pagProd .accordion-header {
+  --bs-accordion-btn-color: #1E1E1E;
+  --bs-accordion-active-color: #1E1E1E;
+  color: #1E1E1E !important;
+}
+
+/*Opciones dentro de los filtros ej. Categorias_Vestidos, Talla_XL,... */
+.pagProd .accordion-body label {
+  color: #1E1E1E !important;
+}
+
+/*Checkbox*/
+/*Edita el cuadrito de de check*/
+.pagProd .form-check-input {
+  color-scheme: light;       /* Fuerza al navegador a dibujar el cuadrito con fondo blanco */
+  accent-color: #4A1210;     /* Pinta el fondo y la palomita de color vino al marcarlo */
+  width: 1.05rem;
+  height: 1.05rem;
+  cursor: pointer;
+  vertical-align: middle;
+}
+
+/* Genera el cursor en forma de manita al estar sobre las opciones para que el usuario sepa que son interactivas, no muy necesario la vdd, atp Im just exploring*/
+.pagProd .form-check-label {
+  cursor:pointer;
+  margin-left: 0.35rem;
+}
+
+/*Despues de marcar*/
+.pagProd .check:checked {
+  background-color: #4A1210;
+  border-color: #4A1210;
+}
+
+
+/*--------------------------------Resultado de Busqueda-----------------------*/
+
+/*Los nombres de las categorias las tenemos en h2*/
+.pagProd h2 {
+  color: #191A1E !important;
+  --bs-heading-color: #9e2f2f;
+  margin-top: 30px;
+  margin-bottom: 30px;
+}
+
+/* Contenedor de la tarjeta: blanco/transparente, sin bordes ni sombras pesadas */
+.pagProd .card {
+  --bs-card-bg: transparent;
+  background-color: transparent !important;
+  /*border: none !important;*/
+  box-shadow: none !important; /*en html si le habia puesto una sombra, pero aqui se la estamos borrando a la fuerza. A mi(mich) si me gusta*/
+}
+
+/* El cuadro detrás de la imagen del articulo */
+.pagProd .card-img-top {
+  /*background-color: #F2EDE4 !important;  /* Aqui decidimos si el fonso de las imagenes de las tarjetas va a ser transparente o que color le dejamos*/
+  border-radius: 6px;
+}
+
+/* Título del producto y Precio */
+.pagProd .card-body h5 {
+  color: #1E1E1E !important;
+  font-size: 1rem;
+}
+
+.pagProd .card-body span {
+  color: #1E1E1E !important;
+  font-size: 0.95rem;
+}
+
+/* Reserva siempre el alto de 2 líneas para el bloque de Título + Precio para que las descripciones queden a la misma altura*/
+.pagProd .card-body > div:first-child {
+  min-height: 3rem; 
+  align-items: flex-start !important; /* Alinea el título y el precio arriba */
+}
+
+
+/* Descripción corta en gris suave (limitada a 2 líneas para que no se desnivelen) */
+.pagProd .descripProductCard {
+  color: #757575 !important;
+  font-size: 0.85rem;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  line-clamp:2;
+  -webkit-box-orient: vertical;
+  overflow: hidden; /*si la descripcion se extiende mucho la acortamos con ... */
+  min-height: 2.6em;
+}
+
+/* Botón color vino oscuro */
+.pagProd .btn-vino {
+  background-color: #4A1210 !important;
+  color: #FFFFFF !important;
+  border: none !important;
+  border-radius: 4px;
+  font-size: 0.85rem;
+  font-weight: 500;
+  padding: 0.55rem 1rem;
+  transition: background-color 0.2s ease;
+}
+
+.pagProd .btn-vino:hover {
+  background-color: #320B0A !important;
+  color: #FFFFFF !important;
+}
+
