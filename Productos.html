@@ -18,8 +18,7 @@
 <!-- ========================================== -->
 
 
-
-<div class="pagProd"> <!--Este div sirve para ponerle fondo a la pag sin tocar el "<body>" just in case-->
+<div class="pagProd"> <!--Este div sirve para ponerle fondo a la pag sin tocar el "<body>" just in case, practicamente lo uso en Css para sustituirlo por el Body-->
 <div class="container"><!--Todo va aqui adentro (SideBar y Resultado de Busqueda)-->
 
     <!---Boton para guardar/despliegar Sidebar, ahi lo checamos, no entra en MVP--->
@@ -31,8 +30,18 @@
     <!------------------- SIDEBAR -------------------->
     <!-- ========================================== -->
     <div class="col-12 md:col-3 collapse collapse-horizontal show border-end" id="menuLateral">
-      <div style="width: 250px;" class="pe-3">    
+      <!--<div style="max-width: 250px; width: 100%;" class="pe-3">-->    
+        <div class="w-100 pe-3">
 
+    <!--Titulo de FILTROS y boton para limpiar filtros-->
+      <!--Contenedor-->
+        <div class="d-flex justify-content-between align-items-center border-bottom pb-3 mb-2"> <!--Alinea los elementos verticalmete al centro, empujando ambos a lados opuestos-->
+        <!-- Titulo filtros -->
+        <h3>Filtros</h3>
+        <!-- Boton limpiar filtros -->
+        <button type="button" class="btn btn-vino btn-xs rounded-0 px-2 py-1">Limpiar filtros</button>
+        </div>
+      
 
     <!-- CONTENEDOR ÚNICO (No lo repitas para cada filtro) -->
     <div class="accordion accordion-flush" id="accordionFiltros">
@@ -95,7 +104,7 @@
          <label class="form-check-label" for="infcalzado">Calzado Infantil</label> 
         </div>
 
-    </div>
+    </div><!--cerramos acordeon-->
    </details>
 
    
@@ -189,7 +198,7 @@
     </details>
 
 
-</div> <!-- Aquí cierra el único contenedor accordion -->
+    </div> <!-- Aquí cierra el único contenedor accordion -->
 
 
       </div>
@@ -200,8 +209,8 @@
     <!-- ========================================== -->
     <div class="col">
      
-    <!-----------------VESTIDOS------------------->    
-    <h2 class="text-center mb-4">Vestidos</h2>    
+    <!--==============VESTIDOS====================-->    
+    <h2 class="text-center">Vestidos</h2>    
     
     <!--------Vestidos tarjetas------->
     <!--<div class="row row-cols-1 sm:row-cols-2 lg:row-cols-3 g-4">-->
@@ -210,55 +219,151 @@
         <!---Vestido1---------------------------------------->
      <div class="col-12 sm:col-6 lg:col-4">  
       <div class="card border-0 shadow-sm h-100">
-       <img class="card-img-top ratio-4x3 object-fit-contain p-2 bg-white" src="PicturesProductos/V1.jfif" alt="Vestido1">
+       <img class="card-img-top ratio-4x3 object-fit-contain p-2" src="PicturesProductos/V1.jfif" alt="Vestido1">
        <div class="card-body">
         <div class="d-flex justify-content-between align-items-baseline"> <!--Para que el titulo del articulo y el precio esten en el mismo renglon pero dif aling-->
          <h5 class="fw-bold mb-0">Vestido Rojo</h5>
-         <span class="fw-semibold">$1800.00</span>
+         <span class="fw-semibold">$1,800.00</span>
         </div>
         <p class="descripProductCard">Encaje delicado y una caida que enamora.</p>
-        <a href="#" class="btn btn-solid theme-danger w-100 d-flex justify-content-center align-items-center gap-2 mt-auto"><span>Ver artículo</span><i class="fa-solid fa-arrow-right fs-xs"></i></a> <!--Boton Ver articulo con flechita y alineado al fondo-->
+        <a href="#" class="btn btn-vino rounded-0 w-100 d-flex justify-content-center align-items-center gap-2 mt-auto">Ver artículo<i class="fa-solid fa-arrow-right fs-xs"></i></a> <!--Boton Ver articulo con flechita y alineado al fondo-->
        </div>
       </div>  
      </div> 
         <!---Vestido2---------------------------------------->
      <div class="col-12 sm:col-6 lg:col-4">  
       <div class="card border-0 shadow-sm h-100">
-       <img class="card-img-top ratio-4x3 object-fit-contain p-2 bg-white" src="PicturesProductos/V2.jfif" alt="Vestido2">
+       <img class="card-img-top ratio-4x3 object-fit-contain p-2" src="PicturesProductos/V2.jfif" alt="Vestido2">
        <div class="card-body">
         <div class="d-flex justify-content-between align-items-baseline"> <!--Para que el titulo del articulo y el precio esten en el mismo renglon pero dif aling-->
          <h5 class="fw-bold mb-0">Vestido de Noche Blanco</h5>
          <span class="fw-semibold">$1,600.00</span>
         </div>
         <p class="descripProductCard">Encaje delicado y una caida que enamora.</p>
-        <a href="#" class="btn btn-solid theme-danger w-100 d-flex justify-content-center align-items-center gap-2 mt-auto"><span>Ver artículo</span><i class="fa-solid fa-arrow-right fs-xs"></i></a> <!--Boton Ver articulo con flechita y alineado al fondo-->
+        <a href="#" class="btn btn-vino rounded-0 w-100 d-flex justify-content-center align-items-center gap-2 mt-auto">Ver artículo<i class="fa-solid fa-arrow-right fs-xs"></i></a>
        </div>
       </div>  
      </div>
         <!---Vestido3---------------------------------------->
      <div class="col-12 sm:col-6 lg:col-4">  
       <div class="card border-0 shadow-sm h-100">
-       <img class="card-img-top ratio-4x3 object-fit-contain p-2 bg-white" src="PicturesProductos/V3.jfif" alt="Vestido3">
+       <img class="card-img-top ratio-4x3 object-fit-contain p-2" src="PicturesProductos/V3.jfif" alt="Vestido3">
        <div class="card-body">
         <div class="d-flex justify-content-between align-items-baseline"> <!--Para que el titulo del articulo y el precio esten en el mismo renglon pero dif aling-->
          <h5 class="fw-bold mb-0">Vestido de Noche Verde Olivo</h5>
          <span class="fw-semibold">$2,500.00</span>
         </div>
         <p class="descripProductCard">Encaje delicado y una caida que enamora.</p>
-        <a href="#" class="btn btn-solid theme-danger w-100 d-flex justify-content-center align-items-center gap-2 mt-auto"><span>Ver artículo</span><i class="fa-solid fa-arrow-right fs-xs"></i></a> <!--Boton Ver articulo con flechita y alineado al fondo-->
+        <a href="#" class="btn btn-vino rounded-0 w-100 d-flex justify-content-center align-items-center gap-2 mt-auto">Ver artículo<i class="fa-solid fa-arrow-right fs-xs"></i></a>
        </div>
       </div>  
      </div>       
 
+    </div><!--Cerramos row g-4 de tarjetas de vestidos-->
 
 
+    <!--==============Trajes====================-->    
+    <h2 class="text-center">Trajes</h2>    
+    
+    <!--------Trajes tarjetas------->
+    <!--<div class="row row-cols-1 sm:row-cols-2 lg:row-cols-3 g-4">-->
+    <div class="row g-4">
 
+        <!---Traje1---------------------------------------->
+     <div class="col-12 sm:col-6 lg:col-4">  
+      <div class="card border-0 shadow-sm h-100">
+       <img class="card-img-top ratio-4x3 object-fit-contain p-2" src="PicturesProductos/T1.jfif" alt="Traje1">
+       <div class="card-body">
+        <div class="d-flex justify-content-between align-items-baseline"> <!--Para que el titulo del articulo y el precio esten en el mismo renglon pero dif aling-->
+         <h5 class="fw-bold mb-0">Traje Azul Marino</h5>
+         <span class="fw-semibold">$1,800.00</span>
+        </div>
+        <p class="descripProductCard">Saco relajado y pantalón flexible.</p>
+       <a href="#" class="btn btn-vino rounded-0 w-100 d-flex justify-content-center align-items-center gap-2 mt-auto">Ver artículo<i class="fa-solid fa-arrow-right fs-xs"></i></a>
+       </div>
+      </div>  
+     </div> 
+        <!---Traje2---------------------------------------->
+     <div class="col-12 sm:col-6 lg:col-4">  
+      <div class="card border-0 shadow-sm h-100">
+       <img class="card-img-top ratio-4x3 object-fit-contain p-2" src="PicturesProductos/T2.jfif" alt="Traje2">
+       <div class="card-body">
+        <div class="d-flex justify-content-between align-items-baseline"> <!--Para que el titulo del articulo y el precio esten en el mismo renglon pero dif aling-->
+         <h5 class="fw-bold mb-0">Traje Vino</h5>
+         <span class="fw-semibold">$1,500.00</span>
+        </div>
+        <p class="descripProductCard">Saco relajado y pantalón flexible..</p>
+        <a href="#" class="btn btn-vino rounded-0 w-100 d-flex justify-content-center align-items-center gap-2 mt-auto">Ver artículo<i class="fa-solid fa-arrow-right fs-xs"></i></a>
+       </div>
+      </div>  
+     </div>
+        <!---Traje3---------------------------------------->
+     <div class="col-12 sm:col-6 lg:col-4">  
+      <div class="card border-0 shadow-sm h-100">
+       <img class="card-img-top ratio-4x3 object-fit-contain p-2" src="PicturesProductos/T3.jfif" alt="Traje3">
+       <div class="card-body">
+        <div class="d-flex justify-content-between align-items-baseline"> <!--Para que el titulo del articulo y el precio esten en el mismo renglon pero dif aling-->
+         <h5 class="fw-bold mb-0">Traje Gris</h5>
+         <span class="fw-semibold">$1,800.00</span>
+        </div>
+        <p class="descripProductCard">Saco relajado y pantalón flexible.</p>
+        <a href="#" class="btn btn-vino rounded-0 w-100 d-flex justify-content-center align-items-center gap-2 mt-auto">Ver artículo<i class="fa-solid fa-arrow-right fs-xs"></i></a>
+       </div>
+      </div>  
+     </div>       
 
+    </div><!--Cerramos row g-4 de tarjetas de trajes-->
 
+    <!--==============Accesorios====================-->    
+    <h2 class="text-center">Accesorios</h2>    
+    
+    <!--------Accesorios tarjetas------->
+    <!--<div class="row row-cols-1 sm:row-cols-2 lg:row-cols-3 g-4">-->
+    <div class="row g-4">
 
-
-
-     </div><!--Cerramos row g-4 de tarjetas de vestidos-->
+        <!---Accesorio1---------------------------------------->
+     <div class="col-12 sm:col-6 lg:col-4">  
+      <div class="card border-0 shadow-sm h-100">
+       <img class="card-img-top ratio-4x3 object-fit-contain p-2" src="PicturesProductos/A1.jfif" alt="Accesorio1">
+       <div class="card-body">
+        <div class="d-flex justify-content-between align-items-baseline"> <!--Para que el titulo del articulo y el precio esten en el mismo renglon pero dif aling-->
+         <h5 class="fw-bold mb-0">Corbata Amarilla con Azul Marino</h5>
+         <span class="fw-semibold">$500.00</span>
+        </div>
+        <p class="descripProductCard">Elegante accesorio para caballero.</p>
+        <a href="#" class="btn btn-vino rounded-0 w-100 d-flex justify-content-center align-items-center gap-2 mt-auto">Ver artículo<i class="fa-solid fa-arrow-right fs-xs"></i></a>
+       </div>
+      </div>  
+     </div> 
+        <!---Accesorio2---------------------------------------->
+     <div class="col-12 sm:col-6 lg:col-4">  
+      <div class="card border-0 shadow-sm h-100">
+       <img class="card-img-top ratio-4x3 object-fit-contain p-2" src="PicturesProductos/A2.jfif" alt="Accesorio2">
+       <div class="card-body">
+        <div class="d-flex justify-content-between align-items-baseline"> <!--Para que el titulo del articulo y el precio esten en el mismo renglon pero dif aling-->
+         <h5 class="fw-bold mb-0">Collar Dorado con Dije Azul</h5>
+         <span class="fw-semibold">$3,200.00</span>
+        </div>
+        <p class="descripProductCard">Elegante accesorio para Dama.</p>
+        <a href="#" class="btn btn-vino rounded-0 w-100 d-flex justify-content-center align-items-center gap-2 mt-auto">Ver artículo<i class="fa-solid fa-arrow-right fs-xs"></i></a>
+       </div>
+      </div>  
+     </div>
+        <!---Accesorio3---------------------------------------->
+     <div class="col-12 sm:col-6 lg:col-4">  
+      <div class="card border-0 shadow-sm h-100">
+       <img class="card-img-top ratio-4x3 object-fit-contain p-2" src="PicturesProductos/A3.jfif" alt="Accesorio3">
+       <div class="card-body">
+        <div class="d-flex justify-content-between align-items-baseline"> <!--Para que el titulo del articulo y el precio esten en el mismo renglon pero dif aling-->
+         <h5 class="fw-bold mb-0">Aretes Azules</h5>
+         <span class="fw-semibold">$2,400.00</span>
+        </div>
+        <p class="descripProductCard">Elegante accesorio para dama.</p>
+        <a href="#" class="btn btn-vino rounded-0 w-100 d-flex justify-content-center align-items-center gap-2 mt-auto">Ver artículo<i class="fa-solid fa-arrow-right fs-xs"></i></a>
+       </div>
+      </div>  
+     </div>            
+    </div><!--Cerramos row g-4 de tarjetas de accesorios--> 
 
 
     </div><!--Cerramos col de resultados de busqueda-->
@@ -268,7 +373,7 @@
 </div> <!--Cerramos container-->
 
 
-</div>
+</div><!-- cerramos body alternativo: pagProd-->
 <!--URL del--> 
 <script src="https://jsdelivr.net" crossorigin="anonymous"></script>
 </body>
