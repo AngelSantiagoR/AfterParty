@@ -31,7 +31,7 @@ body {
 
 /* Fotografía con texto en la parte inferior */
 .foto-evento {
-    background-image: linear-gradient(transparent 45%, #49110B), url('assets/celebracion.png');
+    background-image: linear-gradient(transparent 45%, #49110B), url('PicturesLogIn/celebracion.png');
     background-size: cover;
     background-position: center;
     min-height: 700px;
