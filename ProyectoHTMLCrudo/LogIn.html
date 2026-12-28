@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Iniciar sesión | AfterParty</title>
+    <!-- Bootstrap primero y nuestros estilos después -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="LogIn.css">
+</head>
+<body>
+    <!-- Encabezado sin carrito -->
+    <header class="encabezado">
+        <nav class="container-fluid px-5 d-flex justify-content-between align-items-center gap-3" aria-label="Navegación principal">
+            <a class="marca" href="index.html">After<span>Party</span></a>
+            <div class="d-flex gap-4">
+                <a href="index.html">Inicio</a>
+                <a href="#" onclick="mostrarAviso('El catálogo estará disponible próximamente.'); return false;">Catálogo</a>
+            </div>
+        </nav>
+    </header>
+
+    <main class="container-fluid">
+        <div class="row">
+            <!-- Columna de fotografía -->
+            <section class="col-6 foto-evento">
+                <div class="texto-foto">
+                    <h2>Cada celebración merece una segunda historia.</h2>
+                    <p>Reutiliza. Celebra. Transforma.</p>
+                </div>
+            </section>
+
+            <!-- Columna del formulario -->
+            <section class="col-6 formulario-seccion d-flex align-items-center justify-content-center">
+                <div class="formulario-contenido">
+                    <div class="text-center mb-4">
+                        <span class="estrella" aria-hidden="true">✧</span>
+                        <h1>Bienvenido de nuevo</h1>
+                        <p>Inicia sesión y encuentra lo ideal para tu próximo evento.</p>
+                    </div>
+
+                    <!-- Solo muestra: no envía ni guarda datos -->
+                    <form onsubmit="mostrarAviso('Esta es una maqueta. El inicio de sesión todavía no está disponible.'); return false;">
+                        <div class="mb-4">
+                            <label for="correo" class="form-label">Correo electrónico</label>
+                            <input type="email" class="form-control" id="correo" placeholder="tu@correo.com" autocomplete="username" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="contrasena" class="form-label">Contraseña</label>
+                            <input type="password" class="form-control" id="contrasena" autocomplete="current-password" required>
+                        </div>
+                        <div class="form-check mb-3">
+                            <input type="checkbox" class="form-check-input" id="mostrar" onclick="mostrarContrasena()">
+                            <label class="form-check-label" for="mostrar">Mostrar contraseña</label>
+                        </div>
+                        <div class="text-end mb-4">
+                            <button type="button" class="enlace" onclick="mostrarAviso('La recuperación de contraseña estará disponible próximamente.');">¿Olvidaste tu contraseña?</button>
+                        </div>
+                        <button type="submit" class="btn boton-vino w-100">Iniciar sesión</button>
+                    </form>
+
+                    <p class="text-center mt-4">¿Primera vez aquí?
+                        <button type="button" class="enlace fw-bold" onclick="mostrarAviso('El registro estará disponible próximamente.');">Crear cuenta</button>
+                    </p>
+                    <p id="aviso" class="aviso text-center" role="status"></p>
+                    <div class="text-center mt-4">
+                        <a href="#" onclick="mostrarAviso('El catálogo estará disponible próximamente.'); return false;">← Volver al catálogo</a>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+     <footer>
+            <div>
+                <p class="ft" id="hd-ft">AfterParty</p>
+                <p class="ft" id="nv-ft"><a class="ft" href="index.html">Inicio</a> | <a class="ft" href="#">Catalogo</a> | <a class="ft" type="button" data-bs-toggle="drawer" data-bs-target="#navbarDrawer" aria-controls="navbarDrawer" aria-label="Toggle navigation">Mis pedidos</a> | <a class="ft" href="#">Contacto</a></p>
+                <p class="ft" id="cp-ft">© 2026 AfterParty. Todos los derechos reservados.</p>
+            </div>
+        </footer>
+    <script src="LogIn.js"></script>
+</body>
+</html>

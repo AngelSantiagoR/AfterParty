@@ -1,0 +1,286 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+    rel="stylesheet">
+    <link rel="stylesheet" href="pago_style.css">
+    <title>Checkout</title>
+</head>
+
+<body>
+<!-- ==================Barra de navegación======================== -->
+<!-- ========================================== -->
+
+
+
+
+<br>
+<div class="container checkout-container">
+    <h1 class="checkout-title">Checkout</h1>
+    <div class="row g-4">
+
+        <!-- COLUMNA IZQUIERDA: FORMULARIO -->
+        <div class="col-lg-7">
+            <form>
+
+                <!-- INFORMACIÓN DEL CLIENTE -->
+
+<div class="steps-container">
+
+<!----------------------------------- Primera sección -->
+    <div class="step">
+        <div class="step-number">1</div>
+        <div class="step-content">
+            <h2>Información del cliente</h2>
+                <br>
+                    <div class="mb-3">
+                        <h5>Nombre completo</h5>
+                        <input type="text" class="form-control custom-input" id="nombreCompleto"
+                            placeholder="Nombre de la persona que recibe"/>
+                                <div class="form-text">Nombre de la persona que lo recibe
+                            </div>
+                    </div>
+                <br>
+                    <div class="mb-3">
+                        <h5>Dirección</h5>
+                        
+                        <input type="text" class="form-control"
+                            placeholder="Ej: Avenida 1234">
+                                <div class="form-text">Calle y número
+                            </div>
+                    </div>
+
+                    <div class="row g-2">
+
+                        <div class="col-md-4">
+                            <input type="text" class="form-control"
+                                placeholder="Ej: 09440">
+                                <div class="form-text">Código postal
+                            </div>
+                        </div>
+
+                        <div class="col-md-4">
+                            <input type="text" class="form-control"
+                                placeholder="Ciudad">
+                                <div class="form-text">Ciudad
+                            </div>
+                        </div>
+
+                        <div class="col-md-4">
+                            <input type="text" class="form-control"
+                                placeholder="Estado">
+                                <div class="form-text">Estado
+                            </div>
+                        </div>
+
+                    </div>
+                </section>
+            
+        </div>
+    </div>
+<br>
+<!------------------------------------ Segunda sección -->
+    <div class="step">
+        <div class="step-number">2</div>
+        <div class="step-content">
+            <h2>Método de pago</h2>
+
+
+                <!-- MÉTODO DE PAGO -->
+                <section>
+
+
+                    <div class="d-flex gap-3 mb-4 flex-wrap">
+
+                        <div class="form-check">
+                            <input class="form-check-input"
+                                type="radio" name="payment"
+                                id="tarjeta" checked>
+                            <label class="form-check-label"
+                                for="tarjeta">Tarjeta</label>
+                        </div>
+
+                        <div class="form-check">
+                            <input class="form-check-input"
+                                type="radio" name="payment"
+                                id="paypal">
+                            <label class="form-check-label"
+                                for="paypal">PayPal</label>
+                        </div>
+
+                        <div class="form-check">
+                            <input class="form-check-input"
+                                type="radio" name="payment"
+                                id="applepay">
+                            <label class="form-check-label"
+                                for="applepay">ApplePay</label>
+                        </div>
+
+                    </div>
+
+                    <div class="mb-3">
+                        <input type="text" class="form-control"
+                            placeholder="Nombre como se muestra en la tarjeta">
+                                <div class="form-text">Nombre completo
+                            </div>
+                    </div>
+
+                    <div class="mb-3">
+                        <input type="text" class="form-control"
+                            placeholder="0123 4567 8901">
+                            <div class="form-text">Número de la tarjeta
+                            </div>
+                    </div>
+
+                    <div class="row g-2">
+
+                        <div class="col-md-6">
+                            <input type="text" class="form-control"
+                                placeholder="123">
+                                <div class="form-text">CVV
+                            </div>
+                        </div>
+
+                        <div class="col-md-6">
+                            <input type="text" class="form-control"
+                                placeholder="MM/AA">
+                                <div class="form-text">Fecha de expiración
+                            </div>
+                        </div>
+
+                    </div>
+
+                </section>
+
+            </form>
+
+        </div>
+        </div>
+    </div>
+
+</div>
+
+
+
+
+
+
+
+        <!-- COLUMNA DERECHA: RESUMEN DE COMPRA -->
+        <div class="col-lg-5">
+
+            <aside class="summary-card">
+
+                <h2 class="section-title">
+                    Resumen de compra
+                </h2>
+
+                <!-- PRODUCTO 1 -->
+                <div class="product-item d-flex align-items-start gap-3">
+
+                    <img src="https://placehold.co/100x120"
+                        alt="Vestido de novia Alma"
+                        class="product-img">
+
+                        
+                    <div class="flex-grow-1">
+
+                        <h6>Vestido de novia Alma</h6>
+
+                        
+                        <div class="quantity mb-2">
+                            <button type="button" class="quantity-btn">−</button>
+                                <span class="quantity-number">1</span>
+                            <button type="button" class="quantity-btn">+</button>
+                        </div>
+
+<!--DESCRIPCIÓN-->
+                <br>
+                    <small class="text-secondary">
+                        Pieza única · Máximo 1 unidad
+                    </small>
+
+                <br>
+                    <a href="#" class="small">Eliminar</a>
+
+                    </div>
+
+                    <span class="product-price">$ $$$</span>
+
+                </div>
+
+
+                <!-- PRODUCTO 2 -->
+                <div class="product-item d-flex align-items-start gap-3">
+
+                    <img src="https://placehold.co/100x120"
+                        alt="Vestido de novia Alma"
+                        class="product-img">
+
+                    <div class="flex-grow-1">
+
+                        <h6>Vestido de novia Alma</h6>
+
+                        
+                        <div class="quantity mb-2">
+                            <button type="button" class="quantity-btn">−</button>
+                                <span class="quantity-number">1</span>
+                            <button type="button" class="quantity-btn">+</button>
+                        </div>
+<!--DESCRIPCIÓN-->
+                <br>
+                    <small class="text-secondary">
+                        Pieza única · Máximo 1 unidad
+                    </small>
+
+                <br>
+                    <a href="#" class="small">Eliminar</a>
+                    </div>
+                    <span class="product-price">$ $$$</span>
+                </div>
+
+
+
+                <!-- TOTALES -->
+                <br>
+                <div class="d-flex justify-content-between summary-total mb-4">
+                    <h4>Total</h4>
+                    <strong>$$$</strong>
+                </div>
+
+                    <hr>
+
+                <div class="d-flex justify-content-between mb-2">
+                    <span>Subtotal · 2 artículos</span>
+                    <span>$$$</span>
+                </div>
+
+                <div class="d-flex justify-content-between mb-3">
+                    <span>Envíos · 2 vendedores</span>
+                    <span>$$</span>
+                </div>
+
+
+
+                <button type="button" class="btn btn-pay">
+                    Pagar $$$
+                </button>
+
+            </aside>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<!--Pie de página-->
+
+</body>
+
+</body>
+</html>
