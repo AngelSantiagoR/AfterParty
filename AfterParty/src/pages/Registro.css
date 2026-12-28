@@ -1,0 +1,145 @@
+.registro {
+    --mulled-wine: #49110B;
+    --woodland: #56483B;
+    --antique-marble: #C8C2B7;
+    --charcoal-smoke: #191A1E;
+    --sandlight: #AD9E89;
+    --goat-milk: #E7E5DB;
+
+    font-family: var(--fuente-serif);
+    color: var(--charcoal-smoke);
+    background-color: #ffffff;
+    text-align: left;
+    padding: 32px;
+
+    --fuente-serif: "Libertinus Serif", serif;
+    --fuente-sans: "Inter", sans-serif;
+}
+
+.registro h1,
+.registro h2 {
+    font-family: "Libertinus Serif", serif;
+    color: var(--mulled-wine);
+    font-weight: 400;
+    line-height: 1.15;
+}
+
+.registro h1 {
+    font-size: clamp(28px, 3.5vw, 44px);
+}
+
+.registro h2 {
+    font-size: clamp(26px, 3vw, 38px);
+    margin-bottom: 0;
+}
+
+.registro-descripcion,
+.registro-subtitulo,
+.registro-eslogan,
+.registro .form-text,
+.registro .form-check-label,
+.registro .form-control {
+    font-family: var(--fuente-sans);
+}
+
+.registro-eslogan {
+    font-style: italic;
+}
+
+.registro-tarjeta {
+    background-color: var(--goat-milk);
+    border-radius: 12px;
+    padding: 24px 32px;
+}
+
+.registro-imagen {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+    display: block;
+}
+
+.registro-promocion h1 {
+    margin: 0 0 12px;
+    max-width: 580px;
+    letter-spacing: normal;
+}
+
+.registro-descripcion {
+    font-size: 16px;
+    line-height: 1.4;
+    margin-bottom: 10px;
+}
+
+.registro-eslogan {
+    font-size: 16px;
+    font-style: italic;
+    margin-top: 10px;
+    margin-bottom: 0;
+}
+
+.registro-subtitulo {
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+.registro .form-control {
+    background-color: #ffffff;
+    border: 1px solid var(--antique-marble);
+    border-radius: 6px;
+    min-height: 36px;
+    font-size: 14px;
+}
+
+.registro .form-label {
+    font-size: 16px;
+    margin-bottom: 4px;
+}
+
+.registro .form-text {
+    font-size: 12px;
+}
+
+.registro .form-check-label {
+    font-size: 12px;
+}
+
+.registro .form-control:focus {
+    border-color: var(--mulled-wine);
+    box-shadow: 0 0 0 3px rgba(73, 17, 11, 0.12);
+}
+
+.registro .registro-boton {
+    background-color: var(--mulled-wine);
+    color: #ffffff;
+    font-family: var(--fuente-serif);
+    font-size: 18px;
+    padding: 8px 32px;
+    border-radius: 10px;
+    border: 1px solid var(--mulled-wine);
+}
+
+.registro .registro-boton:hover {
+    background-color: var(--woodland);
+    border-color: var(--woodland);
+    color: #ffffff;
+}
+
+.registro .form-check-input {
+    border-color: var(--sandlight);
+    cursor: pointer;
+}
+
+.registro .form-check-input:checked {
+    background-color: var(--mulled-wine);
+    border-color: var(--mulled-wine);
+}
+
+.registro .form-check-input:focus {
+    border-color: var(--mulled-wine);
+    box-shadow: 0 0 0 3px rgba(73, 17, 11, 0.12);
+}
+
+.registro .form-check-label {
+    cursor: pointer;
+}
