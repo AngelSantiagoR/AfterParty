@@ -6,6 +6,7 @@ import './App.css'
 import Nav from "./components/NavBar.jsx"
 import Prod from "./pages/Products.jsx"
 import Abo from "./pages/About.jsx"
+import Registro from "./pages/Registro.jsx";
 
 function App() {
 
@@ -15,6 +16,7 @@ function App() {
       <Nav/>
       <Routes>
         <Route path="/products" element={<Prod/>} />
+        <Route path="/registro" element={<Registro />} />
 
       </Routes>
       
@@ -23,3 +25,4 @@ function App() {
 }
 
 export default App
+
