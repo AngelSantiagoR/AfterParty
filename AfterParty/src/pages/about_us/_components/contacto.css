@@ -1,0 +1,105 @@
+/* Contacto para proveedores: adaptado del CSS de registro. */
+
+.contacto {
+    --mulled-wine: #49110B;
+    --woodland: #56483B;
+    --antique-marble: #C8C2B7;
+    --charcoal-smoke: #191A1E;
+    --sandlight: #AD9E89;
+    --goat-milk: #E7E5DB;
+
+    --fuente-serif: "Libertinus Serif", serif;
+    --fuente-sans: "Inter", sans-serif;
+
+    font-family: var(--fuente-serif);
+    color: var(--charcoal-smoke);
+    text-align: left;
+    max-width: 1440px;
+    width: 100%;
+    margin-inline: auto;
+    padding: 48px 32px 64px;
+}
+
+.contacto h2 {
+    font-family: "Libertinus Serif", serif;
+    color: var(--mulled-wine);
+    font-weight: 400;
+    line-height: 1.15;
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+}
+
+.contacto-subtitulo,
+.contacto .form-control,
+.contacto .form-select {
+    font-family: var(--fuente-sans);
+}
+
+.contacto-tarjeta {
+    border-radius: 12px;
+    padding: 24px 32px;
+    max-width: 820px;
+    margin-inline: auto;
+}
+
+.contacto-subtitulo {
+    font-size: 1.4rem;
+    margin-bottom: 20px;
+}
+
+.contacto .form-control,
+.contacto .form-select {
+    background-color: #ffffff;
+    border: 1px solid var(--antique-marble);
+    border-radius: 6px;
+    min-height: 36px;
+    font-size: 14px;
+}
+
+.contacto .form-label {
+    font-size: 1.3rem;
+    margin-bottom: 4px;
+}
+
+.contacto .form-control:focus,
+.contacto .form-select:focus {
+    border-color: var(--mulled-wine);
+    box-shadow: 0 0 0 3px rgba(73, 17, 11, 0.12);
+}
+
+.contacto .contacto-boton {
+    background-color: var(--mulled-wine);
+    color: #ffffff;
+    font-family: var(--fuente-serif);
+    font-size: 18px;
+    padding: 8px 32px;
+    border-radius: 10px;
+    border: 1px solid var(--mulled-wine);
+}
+
+.contacto .contacto-boton:hover {
+    background-color: var(--woodland);
+    border-color: var(--woodland);
+    color: #ffffff;
+}
+
+@media (max-width: 767.98px) {
+    .contacto-tarjeta {
+        padding: 24px;
+    }
+}
+
+/* Responsivo: solo disposición, sin tocar fuentes ni tamaños */
+.contacto { width: 100%; margin-inline: auto; }
+.contacto-tarjeta { width: 100%; }
+
+@media (max-width: 767.98px) {
+    .contacto { padding: 40px 12px 48px; }
+    .contacto-tarjeta { padding: 24px 20px; }
+}
+
+@media (max-width: 575.98px) {
+    .contacto { padding: 32px 8px 40px; }
+    .contacto-tarjeta { padding: 20px 16px; border-radius: 10px; }
+    .contacto .contacto-boton { width: 100%; }
+}
