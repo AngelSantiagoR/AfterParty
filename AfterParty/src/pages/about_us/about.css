@@ -1,0 +1,149 @@
+:root:has(.body_about) {
+  color-scheme: light;
+  --text: #6b6375;
+  --text-h: #08060d;
+  --bg: #fff;
+  --border: #e5e4e7;
+}
+
+.body_about {
+  background-color: #fff;
+  color: #111;
+  font-family: "Inter", system-ui, sans-serif;
+  text-align: left;
+  flex: 1;
+  width: 100%;
+}
+
+.body_about h2 {
+  font-family: "Libertinus Serif", Georgia, serif;
+  font-weight: 400;
+}
+
+/* Encabezado centrado */
+.contenedor {
+  padding: 56px 32px 16px;
+}
+
+.h2_somos {
+  font-size: 3rem;
+  font-weight: 400;
+  line-height: 1.1;
+  margin: 0 0 18px;
+}
+
+.subtitulo {
+  font-weight: 400;
+  font-size: 1.5rem;
+  line-height: 1.55;
+  color: #222;
+  margin: 20px;
+}
+
+/* Texto izquierda / imagen derecha */
+.mvv {
+  max-width: 1440px;
+  width: 100%;
+  margin-inline: auto;
+  padding: 48px 32px;
+}
+
+.equipo {
+  max-width: 1440px;
+  width: 100%;
+  margin-inline: auto;
+  padding: 28px 32px 40px;
+}
+
+.cuerpo {
+  padding-right: 8px;
+}
+
+.cuerpo h2 {
+  font-size: 1.65rem;
+  font-weight: 700;
+  margin: 0 0 14px;
+}
+
+.cuerpo p {
+  font-size: 1rem;
+  line-height: 1.7;
+  color: #1f1f1f;
+  margin: 0;
+}
+
+.img_tam {
+  width: 100%;
+  height: 100%;
+  max-width: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* Franjas inferiores */
+.h2_contacto {
+  font-size: 2rem;
+  font-weight: 600;
+  margin: 0;
+  padding: 36px 20px 28px;
+}
+
+.h2_equipo {
+  background: #191A1E;
+  height: auto;
+  color: #FFFFFF;
+  font-size: 3rem;
+  font-weight: 400;
+  margin: 0;
+  padding: 10px 10px;
+}
+
+.col_fondo {
+  background: #e0ddd4;
+  padding: 18px;
+  overflow-wrap: anywhere;
+}
+
+/* Responsivo: solo disposición, fuentes y tamaños igual */
+@media (max-width: 991.98px) {
+  .mvv {
+    padding: 40px 20px 40px;
+  }
+}
+
+@media (max-width: 767.98px) {
+  .contenedor {
+    padding: 40px 16px 8px;
+  }
+
+  .subtitulo {
+    margin: 20px 0;
+  }
+
+  .mvv {
+    padding: 32px 16px 40px;
+  }
+
+  .cuerpo {
+    padding-right: 0;
+  }
+
+  .img_tam {
+    height: auto;
+    aspect-ratio: 4 / 3;
+  }
+
+  .equipo {
+    padding: 24px 16px 32px;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .img_tam {
+    aspect-ratio: 1 / 1;
+  }
+
+  .col_fondo {
+    padding: 14px;
+  }
+}
