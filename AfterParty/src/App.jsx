@@ -15,7 +15,7 @@ function App() {
       <Nav/>
       <Routes>
         <Route path="/products" element={<Prod/>} />
-
+        
       </Routes>
       
     </>
